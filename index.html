@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarketPro Solutions - Consultoría en Marketing Digital</title>
+    <link rel="stylesheet" href="estilos_generales.css">
+    <link rel="stylesheet" href="formulario.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header id="header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-chart-line"></i> MarketPro Solutions</h1>
+            </div>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#mision-vision">Nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Presentación Principal -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h2>Potenciamos Tu Presencia Digital</h2>
+            <p>Somos expertos en marketing digital que ayudamos a empresas a crecer en el mundo online. Desde estrategias SEO hasta campañas publicitarias efectivas.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary" onclick="scrollToSection('contacto')">Solicitar Consulta</button>
+                <button class="btn-secondary" onclick="scrollToSection('servicios')">Ver Servicios</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="marketing-icons">
+                <div class="icon-item"><i class="fab fa-google"></i></div>
+                <div class="icon-item"><i class="fab fa-facebook"></i></div>
+                <div class="icon-item"><i class="fab fa-instagram"></i></div>
+                <div class="icon-item"><i class="fas fa-bullhorn"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2>Nuestros Servicios</h2>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>SEO & SEM</h3>
+                    <p>Optimización para motores de búsqueda y campañas publicitarias que generan resultados medibles y aumentan tu visibilidad online.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>Redes Sociales</h3>
+                    <p>Gestión profesional de redes sociales, creación de contenido y estrategias que conectan con tu audiencia objetivo.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Email Marketing</h3>
+                    <p>Campañas de email marketing personalizadas que nutren leads y convierten prospectos en clientes fieles.</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Analítica Web</h3>
+                    <p>Análisis detallado de métricas y KPIs para optimizar continuamente tus estrategias de marketing digital.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Misión y Visión -->
+    <section id="mision-vision" class="mission-vision">
+        <div class="container">
+            <div class="mv-content">
+                <article class="mission">
+                    <div class="mv-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h2>Nuestra Misión</h2>
+                    <p>Ayudar a empresas de todos los tamaños a alcanzar su máximo potencial en el entorno digital, proporcionando estrategias de marketing innovadoras y efectivas que generen crecimiento sostenible y retorno de inversión comprobado.</p>
+                </article>
+                <article class="vision">
+                    <div class="mv-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h2>Nuestra Visión</h2>
+                    <p>Convertirnos en la agencia de marketing digital de referencia en Latinoamérica, reconocida por nuestra capacidad de transformar negocios tradicionales en marcas digitales exitosas y líderes en sus respectivos mercados.</p>
+                </article>
+            </div>
+            <aside class="stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="200">200+</div>
+                    <div class="stat-label">Clientes Satisfechos</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="95">95%</div>
+                    <div class="stat-label">Tasa de Retención</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="7">7</div>
+                    <div class="stat-label">Años de Experiencia</div>
+                </div>
+            </aside>
+        </div>
+    </section>
+
+    <!-- Formulario de Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2>Contáctanos</h2>
+            <p>¿Listo para hacer crecer tu negocio? Solicita una consulta gratuita y descubre cómo podemos ayudarte.</p>
+            <div class="contact-content">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo *</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                        <span class="error-message" id="nombreError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico *</label>
+                        <input type="email" id="email" name="email" required>
+                        <span class="error-message" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono">
+                        <span class="error-message" id="telefonoError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="empresa">Empresa</label>
+                        <input type="text" id="empresa" name="empresa">
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje *</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" required placeholder="Cuéntanos sobre tu proyecto o necesidades de marketing digital..."></textarea>
+                        <span class="error-message" id="mensajeError"></span>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <input type="checkbox" id="terminos" name="terminos" required>
+                        <label for="terminos">Acepto los términos y condiciones y la política de privacidad</label>
+                        <span class="error-message" id="terminosError"></span>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span class="btn-text">Enviar Consulta</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+                <aside class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Ubicación</h4>
+                            <p>Centro Empresarial Las Cámaras<br>Torre A, Piso 15<br>Guayaquil, Ecuador</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>+593 4 567-8900</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@marketprosolutions.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horario</h4>
+                            <p>Lun - Vie: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-chart-line"></i> MarketPro Solutions</h3>
+                    <p>Tu socio estratégico en marketing digital. Creamos campañas que conectan, convierten y hacen crecer tu negocio en el mundo digital.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">SEO & SEM</a></li>
+                        <li><a href="#servicios">Redes Sociales</a></li>
+                        <li><a href="#servicios">Email Marketing</a></li>
+                        <li><a href="#servicios">Analítica Web</a></li>
+                        <li><a href="#">Content Marketing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#mision-vision">Misión y Visión</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                        <li><a href="#servicios">Nuestros Servicios</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter Marketing</h4>
+                    <p>Recibe tips y estrategias de marketing digital directo en tu inbox.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Tu email profesional" id="newsletter-email">
+                        <button type="button" onclick="subscribeNewsletter()"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MarketPro Solutions. Todos los derechos reservados. | Diseñado para impulsar tu crecimiento digital</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
